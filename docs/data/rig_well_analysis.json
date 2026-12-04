@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:24:17.352569+00:00",
+  "generated_at": "2026-12-04T17:18:09.077827+00:00",
   "rigs": {
     "ASKELADDEN": {
       "rig_name": "ASKELADDEN",
@@ -7,7 +7,7 @@
       "mmsi": "257452000",
       "lat": 61.135112,
       "lon": 2.015695,
-      "last_seen": "2026-12-04T01:49:32.1541803+00:00",
+      "last_seen": "2026-12-04T13:37:37.9266062+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
@@ -39,45 +39,45 @@
       "rig_name": "DEEPSEA ABERDEEN",
       "rig_type": "SEMISUB",
       "mmsi": "310713000",
-      "lat": 59.253507,
-      "lon": 2.602867,
-      "last_seen": "2026-12-04T01:46:48.19447+00:00",
+      "lat": 59.253497,
+      "lon": 2.602843,
+      "last_seen": "2026-12-04T13:38:38.941234+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "25/8-M-3 AH",
-          "distance_m": 1568.3,
+          "distance_m": 1570.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/8-M-3 BH",
-          "distance_m": 1568.3,
+          "distance_m": 1570.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/8-L-4 AH",
-          "distance_m": 36.1,
+          "distance_m": 35.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/11-J-5 AY1H",
-          "distance_m": 3734.8,
+          "distance_m": 3733.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/11-J-5 AY2H",
-          "distance_m": 3734.8,
+          "distance_m": 3733.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/8-M-3 CY1H",
-          "distance_m": 1568.3,
+          "distance_m": 1570.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/8-M-3 CY2H",
-          "distance_m": 1568.3,
+          "distance_m": 1570.0,
           "approach_ratio": null
         }
       ],
@@ -88,15 +88,15 @@
       "rig_name": "ASKEPOTT",
       "rig_type": "JACK-UP",
       "mmsi": "257459000",
-      "lat": 60.505993,
-      "lon": 2.040917,
-      "last_seen": "2026-12-04T01:47:40.7604678+00:00",
+      "lat": 60.505982,
+      "lon": 2.04096,
+      "last_seen": "2026-12-04T13:38:47.1773537+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "30/9-K-13 BH",
-          "distance_m": 48455.7,
+          "distance_m": 48453.0,
           "approach_ratio": null
         }
       ],
@@ -107,25 +107,25 @@
       "rig_name": "COSLPROSPECTOR",
       "rig_type": "SEMISUB",
       "mmsi": "565369000",
-      "lat": 61.199712,
-      "lon": 3.307325,
-      "last_seen": "2026-12-04T01:49:54+00:00",
+      "lat": 61.199287,
+      "lon": 3.307645,
+      "last_seen": "2026-12-04T13:40:03+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "36/7-6 S",
-          "distance_m": 55787.0,
+          "distance_m": 55794.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "35/6-7 S",
-          "distance_m": 52146.9,
+          "distance_m": 52171.7,
           "approach_ratio": null
         },
         {
           "wellbore_name": "35/10-17 S",
-          "distance_m": 74.2,
+          "distance_m": 35.5,
           "approach_ratio": null
         }
       ],
@@ -136,20 +136,20 @@
       "rig_name": "LINUS",
       "rig_type": "JACK-UP",
       "mmsi": "257095000",
-      "lat": 56.548227,
-      "lon": 3.213723,
-      "last_seen": "2026-12-04T01:49:50.8138469+00:00",
+      "lat": 56.548233,
+      "lon": 3.213742,
+      "last_seen": "2026-12-04T13:40:00.6341164+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "1/9-AA-6 H",
-          "distance_m": 23925.7,
+          "distance_m": 23927.1,
           "approach_ratio": null
         },
         {
           "wellbore_name": "2/7-S-30 B",
-          "distance_m": 19722.7,
+          "distance_m": 19723.2,
           "approach_ratio": null
         }
       ],
@@ -189,40 +189,40 @@
       "rig_name": "COSLPIONEER",
       "rig_type": "SEMISUB",
       "mmsi": "563050900",
-      "lat": 61.33953,
-      "lon": 3.956632,
-      "last_seen": "2026-12-04T01:49:22+00:00",
+      "lat": 61.339562,
+      "lon": 3.956725,
+      "last_seen": "2026-12-04T13:37:45+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "25/8-N-1 Y2H",
-          "distance_m": 244383.2,
+          "distance_m": 244388.2,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/8-N-1 Y3H",
-          "distance_m": 244383.2,
+          "distance_m": 244388.2,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/8-24 S",
-          "distance_m": 231331.3,
+          "distance_m": 231336.5,
           "approach_ratio": null
         },
         {
           "wellbore_name": "35/9-B-1 BH",
-          "distance_m": 40.4,
+          "distance_m": 34.5,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/11-GT-1 Y1H",
-          "distance_m": 247972.9,
+          "distance_m": 247977.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/11-GT-1 Y2H",
-          "distance_m": 247972.9,
+          "distance_m": 247977.9,
           "approach_ratio": null
         }
       ],
@@ -233,50 +233,50 @@
       "rig_name": "NOBLE INTEGRATOR",
       "rig_type": "JACK-UP",
       "mmsi": "538010630",
-      "lat": 56.250015,
+      "lat": 56.249988,
       "lon": 3.349075,
-      "last_seen": "2026-12-04T01:49:48.6066081+00:00",
+      "last_seen": "2026-12-04T13:40:08.8582152+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "25/5-G-1",
-          "distance_m": 389606.0,
-          "approach_ratio": null
-        },
-        {
-          "wellbore_name": "25/5-G-2",
-          "distance_m": 389608.1,
-          "approach_ratio": null
-        },
-        {
-          "wellbore_name": "25/5-G-3",
-          "distance_m": 389610.4,
-          "approach_ratio": null
-        },
-        {
-          "wellbore_name": "25/5-G-5",
-          "distance_m": 389604.8,
-          "approach_ratio": null
-        },
-        {
-          "wellbore_name": "25/5-G-6",
-          "distance_m": 389606.9,
-          "approach_ratio": null
-        },
-        {
-          "wellbore_name": "25/5-G-7",
           "distance_m": 389608.9,
           "approach_ratio": null
         },
         {
+          "wellbore_name": "25/5-G-2",
+          "distance_m": 389611.0,
+          "approach_ratio": null
+        },
+        {
+          "wellbore_name": "25/5-G-3",
+          "distance_m": 389613.3,
+          "approach_ratio": null
+        },
+        {
+          "wellbore_name": "25/5-G-5",
+          "distance_m": 389607.8,
+          "approach_ratio": null
+        },
+        {
+          "wellbore_name": "25/5-G-6",
+          "distance_m": 389609.9,
+          "approach_ratio": null
+        },
+        {
+          "wellbore_name": "25/5-G-7",
+          "distance_m": 389611.8,
+          "approach_ratio": null
+        },
+        {
           "wellbore_name": "25/5-G-9",
-          "distance_m": 389603.3,
+          "distance_m": 389606.3,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/5-G-11",
-          "distance_m": 389607.7,
+          "distance_m": 389610.7,
           "approach_ratio": null
         }
       ],
@@ -287,30 +287,30 @@
       "rig_name": "NOBLE INVINCIBLE",
       "rig_type": "JACK-UP",
       "mmsi": "538010632",
-      "lat": 58.920837,
-      "lon": 2.197172,
-      "last_seen": "2026-12-04T01:47:44.7846539+00:00",
+      "lat": 58.920947,
+      "lon": 2.197158,
+      "last_seen": "2026-12-04T13:38:51.1839846+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "16/1-D-12 AY1",
-          "distance_m": 103.7,
+          "distance_m": 92.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "16/1-D-12 AY2",
-          "distance_m": 103.7,
+          "distance_m": 92.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "16/1-D-6 C",
-          "distance_m": 105.3,
+          "distance_m": 93.8,
           "approach_ratio": null
         },
         {
           "wellbore_name": "16/1-D-17 B",
-          "distance_m": 97.7,
+          "distance_m": 86.3,
           "approach_ratio": null
         }
       ],
@@ -321,45 +321,45 @@
       "rig_name": "TRANSOCEAN ENABLER",
       "rig_type": "SEMISUB",
       "mmsi": "258615000",
-      "lat": 72.39066,
-      "lon": 20.12668,
-      "last_seen": "2026-12-04T01:49:53.8234622+00:00",
+      "lat": 72.390648,
+      "lon": 20.126652,
+      "last_seen": "2026-12-04T13:40:03.8420824+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "7220/5-EB-1 Y2H",
-          "distance_m": 16532.7,
+          "distance_m": 16534.3,
           "approach_ratio": null
         },
         {
           "wellbore_name": "7220/5-EC-4 Y2H",
-          "distance_m": 18386.8,
+          "distance_m": 18388.4,
           "approach_ratio": null
         },
         {
           "wellbore_name": "7220/7-CC-1 Y1H",
-          "distance_m": 35.0,
+          "distance_m": 36.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "7220/7-CC-1 Y2H",
-          "distance_m": 35.0,
+          "distance_m": 36.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "7220/7-CC-3 H",
-          "distance_m": 38.3,
+          "distance_m": 38.8,
           "approach_ratio": null
         },
         {
           "wellbore_name": "7220/7-CC-4 Y1H",
-          "distance_m": 29.9,
+          "distance_m": 30.8,
           "approach_ratio": null
         },
         {
           "wellbore_name": "7220/7-CC-4 Y2H",
-          "distance_m": 29.9,
+          "distance_m": 30.8,
           "approach_ratio": null
         }
       ],
@@ -370,65 +370,65 @@
       "rig_name": "SCARABEO 8",
       "rig_type": "SEMISUB",
       "mmsi": "308928000",
-      "lat": 59.999673,
-      "lon": 2.36979,
-      "last_seen": "2026-12-04T01:49:46.6025949+00:00",
+      "lat": 59.999665,
+      "lon": 2.369778,
+      "last_seen": "2026-12-04T13:40:08.8568142+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "16/1-U-12",
-          "distance_m": 114748.4,
+          "distance_m": 114747.4,
           "approach_ratio": null
         },
         {
           "wellbore_name": "30/11-F-1 H",
-          "distance_m": 35.6,
+          "distance_m": 36.0,
           "approach_ratio": null
         },
         {
           "wellbore_name": "30/11-F-3 H",
-          "distance_m": 48.0,
+          "distance_m": 48.4,
           "approach_ratio": null
         },
         {
           "wellbore_name": "30/11-F-6 H",
-          "distance_m": 34.0,
+          "distance_m": 34.7,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-E-4 H",
-          "distance_m": 24243.0,
+          "distance_m": 24242.2,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-E-6 H",
-          "distance_m": 24255.8,
+          "distance_m": 24255.1,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-S-4 H",
-          "distance_m": 25024.1,
+          "distance_m": 25023.7,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-S-4 AH",
-          "distance_m": 25024.1,
+          "distance_m": 25023.7,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-S-4 BH",
-          "distance_m": 25024.1,
+          "distance_m": 25023.7,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-S-4 CH",
-          "distance_m": 25024.1,
+          "distance_m": 25023.7,
           "approach_ratio": null
         },
         {
           "wellbore_name": "30/11-F-1 AH",
-          "distance_m": 35.6,
+          "distance_m": 36.0,
           "approach_ratio": null
         }
       ],
@@ -439,25 +439,25 @@
       "rig_name": "TRANSOCEAN ENCOURAGE",
       "rig_type": "SEMISUB",
       "mmsi": "258627000",
-      "lat": 65.369403,
-      "lon": 7.354693,
-      "last_seen": "2026-12-04T01:49:47.6029055+00:00",
+      "lat": 65.369447,
+      "lon": 7.35477,
+      "last_seen": "2026-12-04T13:40:08.8588676+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "6506/12-H-4 AH",
-          "distance_m": 42298.2,
+          "distance_m": 42304.1,
           "approach_ratio": null
         },
         {
           "wellbore_name": "6507/8-F-3 BH",
-          "distance_m": 34.6,
+          "distance_m": 35.2,
           "approach_ratio": null
         },
         {
           "wellbore_name": "6407/1-C-4 H",
-          "distance_m": 66469.9,
+          "distance_m": 66475.5,
           "approach_ratio": null
         }
       ],
@@ -468,25 +468,25 @@
       "rig_name": "COSLINNOVATOR",
       "rig_type": "SEMISUB",
       "mmsi": "566391000",
-      "lat": 61.019617,
-      "lon": 2.14568,
-      "last_seen": "2026-12-04T01:47:23.5030901+00:00",
+      "lat": 60.689402,
+      "lon": 2.344893,
+      "last_seen": "2026-12-04T13:40:04.8474685+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "16/4-14",
-          "distance_m": 279494.9,
+          "distance_m": 242723.6,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/9-5 S",
-          "distance_m": 187544.4,
+          "distance_m": 149641.7,
           "approach_ratio": null
         },
         {
           "wellbore_name": "31/4-13 S",
-          "distance_m": 57528.9,
+          "distance_m": 38955.8,
           "approach_ratio": null
         }
       ],
@@ -497,15 +497,15 @@
       "rig_name": "SHELF DRILLING BARSK",
       "rig_type": "JACK-UP",
       "mmsi": "636016111",
-      "lat": 58.8438,
-      "lon": 1.742888,
-      "last_seen": "2026-12-04T01:48:08.6627021+00:00",
+      "lat": 58.843793,
+      "lon": 1.742882,
+      "last_seen": "2026-12-04T13:37:11.6304189+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "15/3-A-6 A",
-          "distance_m": 90.6,
+          "distance_m": 91.2,
           "approach_ratio": null
         }
       ],
@@ -516,30 +516,30 @@
       "rig_name": "COSLPROMOTER",
       "rig_type": "SEMISUB",
       "mmsi": "565798000",
-      "lat": 61.444,
-      "lon": 1.953667,
-      "last_seen": "2026-12-04T01:49:54.8283443+00:00",
+      "lat": 61.443667,
+      "lon": 1.953167,
+      "last_seen": "2026-12-04T13:40:03.843166+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "15/5-C-2 H",
-          "distance_m": 311632.9,
+          "distance_m": 311594.4,
           "approach_ratio": null
         },
         {
           "wellbore_name": "16/7-A-2 AH",
-          "distance_m": 351367.8,
+          "distance_m": 351331.2,
           "approach_ratio": null
         },
         {
           "wellbore_name": "35/11-B-11 BH",
-          "distance_m": 97679.2,
+          "distance_m": 97686.3,
           "approach_ratio": null
         },
         {
           "wellbore_name": "33/9-F-4 DH",
-          "distance_m": 55.3,
+          "distance_m": 93.1,
           "approach_ratio": null
         }
       ],
@@ -570,8 +570,8 @@
       "rig_type": "SEMISUB",
       "mmsi": "310767000",
       "lat": 60.110947,
-      "lon": 2.591972,
-      "last_seen": "2026-12-04T01:46:57+00:00",
+      "lon": 2.591983,
+      "last_seen": "2026-12-04T13:39:07.8489332+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
@@ -582,17 +582,17 @@
         },
         {
           "wellbore_name": "30/11-W-4 CH",
-          "distance_m": 40.1,
+          "distance_m": 40.4,
           "approach_ratio": null
         },
         {
           "wellbore_name": "30/11-W-4 DH",
-          "distance_m": 40.1,
+          "distance_m": 40.4,
           "approach_ratio": null
         },
         {
           "wellbore_name": "30/11-W-2 BH",
-          "distance_m": 36.3,
+          "distance_m": 36.8,
           "approach_ratio": null
         }
       ],
@@ -603,9 +603,9 @@
       "rig_name": "DEEPSEA BOLLSTA",
       "rig_type": "SEMISUB",
       "mmsi": "257440000",
-      "lat": 58.723143,
-      "lon": 2.586933,
-      "last_seen": "2026-12-04T01:49:53.82431+00:00",
+      "lat": 58.723398,
+      "lon": 2.587832,
+      "last_seen": "2026-12-04T13:40:03+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [],
@@ -616,30 +616,30 @@
       "rig_name": "DEEPSEA YANTAI",
       "rig_type": "SEMISUB",
       "mmsi": "311000483",
-      "lat": 65.933165,
-      "lon": 7.541025,
-      "last_seen": "2026-12-04T01:49:38.3762085+00:00",
+      "lat": 65.932898,
+      "lon": 7.539853,
+      "last_seen": "2026-12-04T13:39:33.7411449+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "6506/11-U-5",
-          "distance_m": 95588.7,
+          "distance_m": 95534.6,
           "approach_ratio": null
         },
         {
           "wellbore_name": "6506/11-U-6",
-          "distance_m": 95555.6,
+          "distance_m": 95501.6,
           "approach_ratio": null
         },
         {
           "wellbore_name": "6507/2-N-3 H",
-          "distance_m": 36.1,
+          "distance_m": 96.7,
           "approach_ratio": null
         },
         {
           "wellbore_name": "6507/2-N-3 AH",
-          "distance_m": 36.1,
+          "distance_m": 96.7,
           "approach_ratio": null
         }
       ],
@@ -650,15 +650,15 @@
       "rig_name": "WEST ELARA",
       "rig_type": "JACK-UP",
       "mmsi": "259783000",
-      "lat": 58.416707,
-      "lon": 1.714377,
-      "last_seen": "2026-12-04T01:48:03.4460042+00:00",
+      "lat": 58.416708,
+      "lon": 1.714353,
+      "last_seen": "2026-12-04T13:39:01.6284627+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "2/7-S-35 A",
-          "distance_m": 245431.2,
+          "distance_m": 245431.8,
           "approach_ratio": null
         }
       ],
@@ -669,70 +669,70 @@
       "rig_name": "DEEPSEA NORDKAPP",
       "rig_type": "SEMISUB",
       "mmsi": "310776000",
-      "lat": 59.89469,
-      "lon": 2.412103,
-      "last_seen": "2026-12-04T01:49:50.8149148+00:00",
+      "lat": 59.894668,
+      "lon": 2.412137,
+      "last_seen": "2026-12-04T13:40:01.6379602+00:00",
       "rig_moving": false,
       "movement_m": null,
       "assigned_wells": [
         {
           "wellbore_name": "16/1-EA-1 Y3H",
-          "distance_m": 103152.9,
+          "distance_m": 103150.6,
           "approach_ratio": null
         },
         {
           "wellbore_name": "15/6-U-7",
-          "distance_m": 136156.3,
+          "distance_m": 136154.4,
           "approach_ratio": null
         },
         {
           "wellbore_name": "15/6-18 S",
-          "distance_m": 136139.4,
+          "distance_m": 136137.5,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-2 Y1H",
-          "distance_m": 34.6,
+          "distance_m": 36.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-4 H",
-          "distance_m": 46.1,
+          "distance_m": 47.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-2 Y2H",
-          "distance_m": 34.6,
+          "distance_m": 36.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-2 Y3H",
-          "distance_m": 34.6,
+          "distance_m": 36.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-2 Y4H",
-          "distance_m": 34.6,
+          "distance_m": 36.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-4 AY1H",
-          "distance_m": 46.1,
+          "distance_m": 47.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-4 AY2H",
-          "distance_m": 46.1,
+          "distance_m": 47.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-4 AY3H",
-          "distance_m": 46.1,
+          "distance_m": 47.9,
           "approach_ratio": null
         },
         {
           "wellbore_name": "25/2-H-4 AY4H",
-          "distance_m": 46.1,
+          "distance_m": 47.9,
           "approach_ratio": null
         }
       ],
