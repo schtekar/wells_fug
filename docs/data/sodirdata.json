@@ -5670,20 +5670,6 @@
     "lon": 2.369443471000068
   },
   {
-    "wellbore_name": "30/11-F-3 H",
-    "well": "30/11-F-3",
-    "status": "ONLINE/OPERATIONAL",
-    "entryDate": "2026-09-07",
-    "rig_name": "SCARABEO 8",
-    "rig_type": "MOVEABLE",
-    "operator": "Aker BP ASA",
-    "well_type": "DEVELOPMENT",
-    "field": "FULLA",
-    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10609",
-    "lat": 60.00005322000004,
-    "lon": 2.3693824640000685
-  },
-  {
     "wellbore_name": "30/11-F-6 H",
     "well": "30/11-F-6",
     "status": "ONLINE/OPERATIONAL",
@@ -6358,8 +6344,8 @@
   {
     "wellbore_name": "25/2-H-2 Y3H",
     "well": "25/2-H-2",
-    "status": "",
-    "entryDate": "",
+    "status": "ONLINE/OPERATIONAL",
+    "entryDate": "2026-12-10",
     "rig_name": "DEEPSEA NORDKAPP",
     "rig_type": "MOVEABLE",
     "operator": "Aker BP ASA",
@@ -6470,8 +6456,8 @@
   {
     "wellbore_name": "34/10-K-2 DY1H",
     "well": "34/10-K-2",
-    "status": "",
-    "entryDate": "",
+    "status": "ONLINE/OPERATIONAL",
+    "entryDate": "2026-12-12",
     "rig_name": "ASKELADDEN",
     "rig_type": "MOVEABLE",
     "operator": "Equinor Energy AS",
@@ -6858,5 +6844,19 @@
     "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10708",
     "lat": 59.72874513900007,
     "lon": 2.558301024000059
+  },
+  {
+    "wellbore_name": "34/10-C-37 A",
+    "well": "34/10-C-37",
+    "status": "",
+    "entryDate": "",
+    "rig_name": "GULLFAKS C",
+    "rig_type": "FIXED",
+    "operator": "Equinor Energy AS",
+    "well_type": "EXPLORATION",
+    "field": "UNKNOWN",
+    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/exploration/all/10709",
+    "lat": 61.21437418900007,
+    "lon": 2.272589776000075
   }
 ]
