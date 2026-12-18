@@ -1,13 +1,19 @@
 {
   "num_rigs": 21,
-  "num_wells": 490,
+  "num_wells": 489,
   "entered_wells": 67,
-  "not_entered_wells": 423,
+  "not_entered_wells": 422,
   "stationary_rigs": 21,
   "moving_rigs": 0,
   "jackups": 7,
   "semisubs": 0,
   "recent_wells": [
+    {
+      "wellbore_name": "16/2-D-20 Y2",
+      "rig_name": "JOHAN SVERDRUP DP",
+      "entry_date": "2026-12-17",
+      "days_since_entry": 1
+    },
     {
       "wellbore_name": "34/10-K-2 DY1H",
       "rig_name": "ASKELADDEN",
@@ -403,12 +409,6 @@
       "rig_name": "SCARABEO 8",
       "entry_date": "2026-09-10",
       "days_since_entry": 99
-    },
-    {
-      "wellbore_name": "30/8-7 S",
-      "rig_name": "DEEPSEA BERGEN",
-      "entry_date": "2026-09-09",
-      "days_since_entry": 100
     }
   ]
 }
