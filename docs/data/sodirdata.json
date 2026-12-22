@@ -5880,20 +5880,6 @@
     "lon": 2.2426326880000715
   },
   {
-    "wellbore_name": "16/1-D-12 AY1",
-    "well": "16/1-D-12",
-    "status": "CLOSED",
-    "entryDate": "2026-09-13",
-    "rig_name": "NOBLE INVINCIBLE",
-    "rig_type": "MOVEABLE",
-    "operator": "Aker BP ASA",
-    "well_type": "DEVELOPMENT",
-    "field": "IVAR AASEN",
-    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10640",
-    "lat": 58.92171523900004,
-    "lon": 2.1965641550000328
-  },
-  {
     "wellbore_name": "16/1-D-12 AY2",
     "well": "16/1-D-12",
     "status": "CLOSED",
@@ -6788,5 +6774,33 @@
     "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/exploration/all/10709",
     "lat": 61.21437418900007,
     "lon": 2.272589776000075
+  },
+  {
+    "wellbore_name": "25/8-25",
+    "well": "25/8-25",
+    "status": "",
+    "entryDate": "",
+    "rig_name": "COSLPROSPECTOR",
+    "rig_type": "MOVEABLE",
+    "operator": "V\u00e5r Energi ASA",
+    "well_type": "EXPLORATION",
+    "field": "UNKNOWN",
+    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/exploration/all/10710",
+    "lat": 59.351576987000044,
+    "lon": 2.4907608050000363
+  },
+  {
+    "wellbore_name": "16/1-D-11 AY2",
+    "well": "16/1-D-11",
+    "status": "",
+    "entryDate": "",
+    "rig_name": "NOBLE INVINCIBLE",
+    "rig_type": "MOVEABLE",
+    "operator": "Aker BP ASA",
+    "well_type": "DEVELOPMENT",
+    "field": "IVAR AASEN",
+    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10711",
+    "lat": 58.921704238000075,
+    "lon": 2.1965281540000205
   }
 ]
