@@ -5278,20 +5278,6 @@
     "lon": 1.90142718900006
   },
   {
-    "wellbore_name": "30/6-C-22 A",
-    "well": "30/6-C-22",
-    "status": "CLOSED",
-    "entryDate": "2026-09-15",
-    "rig_name": "OSEBERG C",
-    "rig_type": "FIXED",
-    "operator": "Equinor Energy AS",
-    "well_type": "DEVELOPMENT",
-    "field": "OSEBERG",
-    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10175",
-    "lat": 60.607631628000036,
-    "lon": 2.7741613120000466
-  },
-  {
     "wellbore_name": "2/7-S-30 B",
     "well": "2/7-S-30",
     "status": "",
@@ -5374,20 +5360,6 @@
     "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10372",
     "lat": 60.17955679000005,
     "lon": 2.5881491000000665
-  },
-  {
-    "wellbore_name": "16/7-A-2 AH",
-    "well": "16/7-A-2",
-    "status": "PRODUCING",
-    "entryDate": "2026-09-15",
-    "rig_name": "COSLPROMOTER",
-    "rig_type": "MOVEABLE",
-    "operator": "Equinor Energy AS",
-    "well_type": "DEVELOPMENT",
-    "field": "SIGYN",
-    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10392",
-    "lat": 58.28438467700005,
-    "lon": 2.042174146000036
   },
   {
     "wellbore_name": "34/4-C-5 AH",
@@ -5476,7 +5448,7 @@
   {
     "wellbore_name": "25/8-L-4 AH",
     "well": "25/8-L-4",
-    "status": "ONLINE/OPERATIONAL",
+    "status": "CLOSED",
     "entryDate": "2026-11-28",
     "rig_name": "DEEPSEA ABERDEEN",
     "rig_type": "MOVEABLE",
@@ -5546,7 +5518,7 @@
   {
     "wellbore_name": "25/11-J-5 AY2H",
     "well": "25/11-J-5",
-    "status": "ONLINE/OPERATIONAL",
+    "status": "CLOSED",
     "entryDate": "2026-10-04",
     "rig_name": "DEEPSEA ABERDEEN",
     "rig_type": "MOVEABLE",
@@ -6036,7 +6008,7 @@
   {
     "wellbore_name": "25/11-G-26 BY2",
     "well": "25/11-G-26",
-    "status": "ONLINE/OPERATIONAL",
+    "status": "CLOSED",
     "entryDate": "2026-11-29",
     "rig_name": "GRANE",
     "rig_type": "FIXED",
@@ -6050,8 +6022,8 @@
   {
     "wellbore_name": "25/11-G-26 BY3",
     "well": "25/11-G-26",
-    "status": "",
-    "entryDate": "",
+    "status": "ONLINE/OPERATIONAL",
+    "entryDate": "2026-12-20",
     "rig_name": "GRANE",
     "rig_type": "FIXED",
     "operator": "Equinor Energy AS",
@@ -6218,7 +6190,7 @@
   {
     "wellbore_name": "25/2-H-2 Y1H",
     "well": "25/2-H-2",
-    "status": "ONLINE/OPERATIONAL",
+    "status": "CLOSED",
     "entryDate": "2026-10-28",
     "rig_name": "DEEPSEA NORDKAPP",
     "rig_type": "MOVEABLE",
@@ -6386,8 +6358,8 @@
   {
     "wellbore_name": "34/10-K-2 DY2H",
     "well": "34/10-K-2",
-    "status": "",
-    "entryDate": "",
+    "status": "ONLINE/OPERATIONAL",
+    "entryDate": "2026-12-22",
     "rig_name": "ASKELADDEN",
     "rig_type": "MOVEABLE",
     "operator": "Equinor Energy AS",
@@ -6428,7 +6400,7 @@
   {
     "wellbore_name": "16/1-D-6 C",
     "well": "16/1-D-6",
-    "status": "ONLINE/OPERATIONAL",
+    "status": "CLOSED",
     "entryDate": "2026-11-17",
     "rig_name": "NOBLE INVINCIBLE",
     "rig_type": "MOVEABLE",
