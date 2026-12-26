@@ -1,13 +1,19 @@
 {
   "num_rigs": 22,
-  "num_wells": 484,
-  "entered_wells": 61,
-  "not_entered_wells": 423,
+  "num_wells": 482,
+  "entered_wells": 60,
+  "not_entered_wells": 422,
   "stationary_rigs": 22,
   "moving_rigs": 0,
   "jackups": 7,
   "semisubs": 0,
   "recent_wells": [
+    {
+      "wellbore_name": "25/8-M-3 AH",
+      "rig_name": "DEEPSEA ABERDEEN",
+      "entry_date": "2026-12-23",
+      "days_since_entry": 3
+    },
     {
       "wellbore_name": "34/10-K-2 DY2H",
       "rig_name": "ASKELADDEN",
@@ -361,18 +367,6 @@
       "rig_name": "SCARABEO 8",
       "entry_date": "2026-09-18",
       "days_since_entry": 99
-    },
-    {
-      "wellbore_name": "6506/12-H-4 AH",
-      "rig_name": "TRANSOCEAN ENCOURAGE",
-      "entry_date": "2026-09-17",
-      "days_since_entry": 100
-    },
-    {
-      "wellbore_name": "34/10-D-4 CH",
-      "rig_name": "ASKELADDEN",
-      "entry_date": "2026-09-17",
-      "days_since_entry": 100
     }
   ]
 }
