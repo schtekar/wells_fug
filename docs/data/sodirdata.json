@@ -4636,8 +4636,8 @@
   {
     "wellbore_name": "25/8-M-3 AH",
     "well": "25/8-M-3",
-    "status": "",
-    "entryDate": "",
+    "status": "ONLINE/OPERATIONAL",
+    "entryDate": "2026-12-23",
     "rig_name": "DEEPSEA ABERDEEN",
     "rig_type": "MOVEABLE",
     "operator": "Equinor Energy AS",
@@ -5392,7 +5392,7 @@
   {
     "wellbore_name": "7220/5-EB-1 Y2H",
     "well": "7220/5-EB-1",
-    "status": "ONLINE/OPERATIONAL",
+    "status": "CLOSED",
     "entryDate": "2026-11-02",
     "rig_name": "TRANSOCEAN ENABLER",
     "rig_type": "MOVEABLE",
@@ -5670,20 +5670,6 @@
     "lon": 1.8294518440000616
   },
   {
-    "wellbore_name": "6506/12-H-4 AH",
-    "well": "6506/12-H-4",
-    "status": "PRODUCING",
-    "entryDate": "2026-09-17",
-    "rig_name": "TRANSOCEAN ENCOURAGE",
-    "rig_type": "MOVEABLE",
-    "operator": "Equinor Energy AS",
-    "well_type": "DEVELOPMENT",
-    "field": "\u00c5SGARD",
-    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10623",
-    "lat": 65.11818733100006,
-    "lon": 6.672558541000058
-  },
-  {
     "wellbore_name": "25/2-S-4 AH",
     "well": "25/2-S-4",
     "status": "PLUGGED",
@@ -5822,20 +5808,6 @@
     "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10637",
     "lat": 65.93328441800003,
     "lon": 7.5417641240000535
-  },
-  {
-    "wellbore_name": "34/10-D-4 CH",
-    "well": "34/10-D-4",
-    "status": "PRODUCING",
-    "entryDate": "2026-09-17",
-    "rig_name": "ASKELADDEN",
-    "rig_type": "MOVEABLE",
-    "operator": "Equinor Energy AS",
-    "well_type": "DEVELOPMENT",
-    "field": "GULLFAKS S\u00d8R",
-    "fact_page_url": "https://factpages.sodir.no/wellbore/pageview/development/all/10639",
-    "lat": 61.123581253000054,
-    "lon": 2.2426326880000715
   },
   {
     "wellbore_name": "16/1-D-12 AY2",
@@ -6330,7 +6302,7 @@
   {
     "wellbore_name": "34/10-K-2 DY1H",
     "well": "34/10-K-2",
-    "status": "ONLINE/OPERATIONAL",
+    "status": "CLOSED",
     "entryDate": "2026-12-12",
     "rig_name": "ASKELADDEN",
     "rig_type": "MOVEABLE",
@@ -6442,7 +6414,7 @@
   {
     "wellbore_name": "30/11-W-2 BH",
     "well": "30/11-W-2",
-    "status": "ONLINE/OPERATIONAL",
+    "status": "CLOSED",
     "entryDate": "2026-12-05",
     "rig_name": "DEEPSEA STAVANGER",
     "rig_type": "MOVEABLE",
