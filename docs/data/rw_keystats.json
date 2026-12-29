@@ -1,13 +1,25 @@
 {
   "num_rigs": 22,
   "num_wells": 481,
-  "entered_wells": 59,
-  "not_entered_wells": 422,
+  "entered_wells": 61,
+  "not_entered_wells": 420,
   "stationary_rigs": 22,
   "moving_rigs": 0,
   "jackups": 7,
   "semisubs": 0,
   "recent_wells": [
+    {
+      "wellbore_name": "25/2-H-2 Y4H",
+      "rig_name": "DEEPSEA NORDKAPP",
+      "entry_date": "2026-12-27",
+      "days_since_entry": 2
+    },
+    {
+      "wellbore_name": "16/1-D-17 B",
+      "rig_name": "NOBLE INVINCIBLE",
+      "entry_date": "2026-12-24",
+      "days_since_entry": 5
+    },
     {
       "wellbore_name": "25/8-M-3 AH",
       "rig_name": "DEEPSEA ABERDEEN",
