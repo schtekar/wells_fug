@@ -1,13 +1,19 @@
 {
   "num_rigs": 22,
   "num_wells": 481,
-  "entered_wells": 61,
-  "not_entered_wells": 420,
+  "entered_wells": 62,
+  "not_entered_wells": 419,
   "stationary_rigs": 22,
   "moving_rigs": 0,
   "jackups": 7,
   "semisubs": 0,
   "recent_wells": [
+    {
+      "wellbore_name": "30/11-F-1 AH",
+      "rig_name": "SCARABEO 8",
+      "entry_date": "2026-12-28",
+      "days_since_entry": 3
+    },
     {
       "wellbore_name": "25/2-H-2 Y4H",
       "rig_name": "DEEPSEA NORDKAPP",
